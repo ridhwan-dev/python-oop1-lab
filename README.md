@@ -144,3 +144,40 @@ Before you submit your solution, you need to save your progress with git.
   * Click on + Create Submission. Connect your repository for this lab.
   * For additional information on submitting assignments in CodeGrade: [Getting Started in Canvas](https://help.codegrade.com/for-students/getting-started/getting-started-in-canvas)
 
+
+## Completed Implementation
+
+This project contains two Python classes:
+
+### Book Class
+- Initializes a book with a title and page count.
+- Validates that the page count is an integer.
+- Provides a `turn_page()` method that displays a reading message.
+
+### Coffee Class
+- Initializes coffee with a size and price.
+- Validates that the size is Small, Medium, or Large.
+- Provides a `tip()` method that displays a message and increases the price by 1.
+
+## Running the Tests
+
+Install dependencies:
+
+```bash
+pipenv install --dev
+```
+
+Run all tests:
+
+```bash
+pipenv run pytest -v
+```
+
+## Test Results
+
+All 7 tests pass:
+- Book: 3 tests passed.
+- Coffee: 4 tests passed.
+### Test Results Screenshot
+
+![All 7 Book and Coffee tests passing](screenshots/test-results.png)
